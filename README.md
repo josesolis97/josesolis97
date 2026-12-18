@@ -2,7 +2,7 @@
 
 Desarrollador **full-stack** en Buenos Aires. Construyo sistemas de gestión que resuelven problemas operativos reales: control de personal, rastreo GPS de flotas, presentismo y liquidación de horas, y administración de edificios. Me ocupo de todo el ciclo: modelo de datos, backend, frontend, despliegue con Docker y operación del servidor.
 
-🌐 [maxsitios.com.ar](https://maxsitios.com.ar)
+💼 [LinkedIn](https://www.linkedin.com/in/jose-antonio-solis-cabrera-6bb633300/) · 🌐 [maxsitios.com.ar](https://maxsitios.com.ar)
 
 ## 🚀 Proyectos destacados
 
